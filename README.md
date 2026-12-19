@@ -1,3 +1,4 @@
-<img width="1402" height="1122" alt="python ahmed" src="https://github.com/user-attachments/assets/84b5b5d8-7473-4339-9eb4-8f17f9e4460b" />
+<img width="1248" height="832" alt="PyCart" src="https://github.com/user-attachments/assets/be522148-6cd5-40c5-b264-c343a1ca2a1f" />
+
 # PyCart-simple-system
 a simple cart app built in python
